@@ -1,0 +1,130 @@
+/* Custom Professional Legal Theme */
+
+:root {
+    --legal-navy: #2c3e50;
+    --legal-accent: #34495e;
+    --success-green: #27ae60;
+    --sidebar-width: 240px;
+}
+
+body {
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    background: var(--legal-navy);
+    min-height: 100vh;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    position: fixed;
+    width: var(--sidebar-width);
+    padding-top: 20px;
+    z-index: 100;
+}
+
+.sidebar .nav-link {
+    color: #bdc3c7;
+    font-weight: 500;
+    padding: 12px 20px;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    margin: 4px 10px;
+}
+
+.sidebar .nav-link:hover, 
+.sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.sidebar .nav-link i {
+    margin-right: 10px;
+}
+
+/* Main Content Adjustment */
+main {
+    margin-left: var(--sidebar-width);
+    padding: 30px;
+}
+
+/* Dashboard Cards */
+.card-stat {
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+.card-stat:hover {
+    transform: translateY(-5px);
+}
+
+.card-stat h6 {
+    color: #7f8c8d;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.card-stat h2 {
+    font-weight: 700;
+    color: var(--legal-navy);
+}
+
+/* Table Styling */
+.table-responsive {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+}
+
+.table thead {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.table thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    color: #555;
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+/* Status Badges */
+.badge {
+    padding: 6px 12px;
+    font-weight: 500;
+    border-radius: 50px;
+}
+
+/* Custom Button */
+.btn-primary {
+    background-color: #2980b9;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: #1f6391;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        position: relative;
+    }
+    main {
+        margin-left: 0;
+    }
+}
